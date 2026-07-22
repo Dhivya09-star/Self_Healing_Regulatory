@@ -1,0 +1,38 @@
+# FDA RAG Intelligence System — Python Dependencies
+# ===================================================
+# Install all at once: pip install -r requirements.txt
+# 
+# BEGINNER NOTE: 
+#   Each line is a package name.
+#   Versions are pinned to ensure compatibility.
+#   The # comments explain what each package does.
+
+# ── Core Web Framework ──────────────────────────────────────────────
+streamlit==1.35.0           # Web app framework — turns Python into a web app
+
+# ── Database ────────────────────────────────────────────────────────
+psycopg2-binary==2.9.9      # PostgreSQL adapter for Python (binary = no compilation needed)
+
+# ── AI / ML ─────────────────────────────────────────────────────────
+sentence-transformers==2.7.0  # Embedding model (all-MiniLM-L6-v2)
+transformers>=4.38.0,<4.41.0  # Compatible HuggingFace transformers version
+torch==2.3.0                  # PyTorch — required by sentence-transformers
+numpy==1.26.4                 # Numerical computing (vector operations)
+
+# ── PDF Processing ──────────────────────────────────────────────────
+PyMuPDF==1.24.3             # PDF parsing library (imported as 'fitz')
+
+# ── Data Processing & Visualization ─────────────────────────────────
+pandas==2.2.2               # DataFrame library for dashboard data manipulation
+plotly==5.22.0              # Interactive charts for the dashboard
+
+# ── Environment & Config ─────────────────────────────────────────────
+python-dotenv==1.0.1        # Load .env file into environment variables
+
+# ── Optional: OpenAI Integration ────────────────────────────────────
+# Uncomment the line below to enable GPT-3.5 answers (requires API key)
+# openai==1.35.0            # OpenAI Python client
+
+# ── Development & Testing (optional) ────────────────────────────────
+# pytest==8.2.2             # Unit testing
+# black==24.4.2             # Code formatter
